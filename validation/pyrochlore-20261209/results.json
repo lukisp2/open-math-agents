@@ -1,0 +1,75 @@
+{
+  "test_physical.json": {
+    "passed": true,
+    "spins": 12,
+    "subgraphs": 8,
+    "norm": 1.0547633461209989,
+    "physical_energy": -1.2380508130756789,
+    "decomposed_energy": -1.2380508130756784,
+    "absolute_error": 4.440892098500626e-16,
+    "pair_excess": 0.8539733596512904
+  },
+  "b2-fast-integer-arithmetic-test.json": {
+    "passed": true,
+    "exact_entry_checks": 6480,
+    "bit_scales": [
+      [
+        12,
+        12
+      ],
+      [
+        14,
+        26
+      ],
+      [
+        27,
+        19
+      ],
+      [
+        32,
+        18
+      ],
+      [
+        39,
+        10
+      ],
+      [
+        48,
+        4
+      ]
+    ]
+  },
+  "test_pair_recoupling.json": {
+    "passed": true,
+    "beta": [
+      "sqrt(6)/18",
+      "-sqrt(2)/3",
+      "-5*sqrt(2)/18"
+    ],
+    "gamma": {
+      "(1, 1)": "1/6",
+      "(2, 2)": "5/12",
+      "(1, 0)": "-sqrt(3)/18",
+      "(0, 1)": "-sqrt(3)/18",
+      "(2, 1)": "-5/36",
+      "(1, 2)": "-5/36"
+    }
+  },
+  "test_vacancy.json": {
+    "passed": true,
+    "exact_inequalities": 4424,
+    "graphs": [
+      "triangle",
+      "K4",
+      "K5",
+      "octahedron"
+    ],
+    "weight_samples_per_graph": 4,
+    "arbitrary_capacity_samples_per_graph": 16
+  },
+  "b2-coupling-test.json": {
+    "passed": true,
+    "retained_interval_coefficients": 168,
+    "omitted_coefficients_proved_exactly_zero": 0
+  }
+}
