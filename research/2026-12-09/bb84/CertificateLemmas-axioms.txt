@@ -1,3 +1,5 @@
+'BB84Certificate.matrix_root_lower_of_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BB84Certificate.matrix_root_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BB84Certificate.scalar_step' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BB84Certificate.normalized_iterate' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BB84Certificate.root_iterate_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]

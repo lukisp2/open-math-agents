@@ -1,0 +1,133 @@
+{
+  "CB_upper": "0.9345615665326252",
+  "CE_lower": "0.9345615666143639",
+  "tested_powers_of_two": [
+    {
+      "N": 1048576,
+      "raw_bits": 268435456,
+      "log_comparison_margin": "[-20.42759410178517927307322431024665676055 +/- 3.62e-39]",
+      "positive": false
+    },
+    {
+      "N": 2097152,
+      "raw_bits": 536870912,
+      "log_comparison_margin": "[-21.46694121337195355930373997243092792632 +/- 4.76e-39]",
+      "positive": false
+    },
+    {
+      "N": 4194304,
+      "raw_bits": 1073741824,
+      "log_comparison_margin": "[-22.50628162170393835868593080330049943236 +/- 1.20e-39]",
+      "positive": false
+    },
+    {
+      "N": 8388608,
+      "raw_bits": 2147483648,
+      "log_comparison_margin": "[-23.54549750479653909361820177412992016933 +/- 4.44e-40]",
+      "positive": false
+    },
+    {
+      "N": 16777216,
+      "raw_bits": 4294967296,
+      "log_comparison_margin": "[-24.58438758447786344940333843858149233488 +/- 4.97e-39]",
+      "positive": false
+    },
+    {
+      "N": 33554432,
+      "raw_bits": 8589934592,
+      "log_comparison_margin": "[-25.62257269477771941361380959544321451162 +/- 7.96e-40]",
+      "positive": false
+    },
+    {
+      "N": 67108864,
+      "raw_bits": 17179869184,
+      "log_comparison_margin": "[-26.65931058827214825181953705943300399333 +/- 2.58e-39]",
+      "positive": false
+    },
+    {
+      "N": 134217728,
+      "raw_bits": 34359738368,
+      "log_comparison_margin": "[-27.69312791609231529120055551642943099370 +/- 4.32e-39]",
+      "positive": false
+    },
+    {
+      "N": 268435456,
+      "raw_bits": 68719476736,
+      "log_comparison_margin": "[-28.72108574815141864664767454134068726252 +/- 4.34e-39]",
+      "positive": false
+    },
+    {
+      "N": 536870912,
+      "raw_bits": 137438953472,
+      "log_comparison_margin": "[-29.73731165996108534928061916907932337224 +/- 1.29e-39]",
+      "positive": false
+    },
+    {
+      "N": 1073741824,
+      "raw_bits": 274877906944,
+      "log_comparison_margin": "[-30.73006461771777116374305588993283867107 +/- 3.55e-39]",
+      "positive": false
+    },
+    {
+      "N": 2147483648,
+      "raw_bits": 549755813888,
+      "log_comparison_margin": "[-31.67586523733089708831765091837336542945 +/- 1.42e-39]",
+      "positive": false
+    },
+    {
+      "N": 4294967296,
+      "raw_bits": 1099511627776,
+      "log_comparison_margin": "[-32.52775664104286587216990615323621279229 +/- 2.49e-39]",
+      "positive": false
+    },
+    {
+      "N": 8589934592,
+      "raw_bits": 2199023255552,
+      "log_comparison_margin": "[-33.19182640651522457374422742037956115707 +/- 4.47e-39]",
+      "positive": false
+    },
+    {
+      "N": 17179869184,
+      "raw_bits": 4398046511104,
+      "log_comparison_margin": "[-33.48025062999209411110397913146774618051 +/- 1.66e-39]",
+      "positive": false
+    },
+    {
+      "N": 34359738368,
+      "raw_bits": 8796093022208,
+      "log_comparison_margin": "[-33.01738216840471152315042740353838052336 +/- 1.56e-39]",
+      "positive": false
+    },
+    {
+      "N": 68719476736,
+      "raw_bits": 17592186044416,
+      "log_comparison_margin": "[-31.05192720500337696386968575896924970045 +/- 4.87e-39]",
+      "positive": false
+    },
+    {
+      "N": 137438953472,
+      "raw_bits": 35184372088832,
+      "log_comparison_margin": "[-26.08129843797384485363675055587215478934 +/- 6.71e-40]",
+      "positive": false
+    },
+    {
+      "N": 274877906944,
+      "raw_bits": 70368744177664,
+      "log_comparison_margin": "[-15.10032149811336539031389804278753306784 +/- 3.73e-39]",
+      "positive": false
+    },
+    {
+      "N": 549755813888,
+      "raw_bits": 140737488355328,
+      "log_comparison_margin": "[7.901352187275069791639752224626814913938 +/- 2.25e-41]",
+      "positive": true
+    }
+  ],
+  "chosen": {
+    "N": 549755813888,
+    "raw_bits": 140737488355328,
+    "log_comparison_margin": "[7.901352187275069791639752224626814913938 +/- 2.25e-41]",
+    "positive": true
+  },
+  "conditional_on": "Finite outer entropy inequality in DTitovAI PC231 pinned proof, not an independent full-security validation"
+}

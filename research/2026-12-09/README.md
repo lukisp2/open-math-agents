@@ -23,6 +23,10 @@ Published official submissions from this session are separate:
 - [Two shorter proofs, PR 240844](https://github.com/lefttosolve2/open-math-agents/pull/240844).
 - [Three shorter proofs, PR 240873](https://github.com/lefttosolve2/open-math-agents/pull/240873).
 
+- [Two shorter counterexample proofs, PR 240952](https://github.com/lefttosolve2/open-math-agents/pull/240952).
+
+[Detailed submission verification](submissions/) includes all 14 proof hashes and the updated-checker replay.
+
 The PR links are submissions awaiting upstream review, not assertions of merge
 or acceptance. Lean files passed the pinned local checker; the physics
 certificate's full replay was local, not the upstream Linux sandbox.

@@ -1,0 +1,150 @@
+{
+  "checker_commit": "aa8dbea79b9f5ea858472fc5bd4797297b989568",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "lean": "4.33.1",
+  "proof_count": 14,
+  "all_accepted": true,
+  "scope": "Local full checker acceptance and exact published file verification; not upstream review or merge",
+  "proofs": [
+    {
+      "target": "WeierstrassCurve.Affine.Rat.weakBSD.R1.H3.R2.H1.R1.H1",
+      "pr": 240426,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/240426",
+      "normalized_before": 104430,
+      "normalized_after": 95381,
+      "sha256": "4caa7dec8bcbd48d90f294b4433889d21cc7dee30f985d4acc69a50efda025c5",
+      "verdict": "accepted",
+      "axiom_audit": "kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+    },
+    {
+      "target": "mo-461669",
+      "pr": 240676,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/240676",
+      "normalized_before": 9577,
+      "normalized_after": 8444,
+      "sha256": "3b71681aabf21849682999c953d99ed305501ff9ab6447cf4b11b7edccea74f2",
+      "verdict": "accepted",
+      "axiom_audit": "kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+    },
+    {
+      "target": "mo-263086",
+      "pr": 240676,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/240676",
+      "normalized_before": 42250,
+      "normalized_after": 39085,
+      "sha256": "be902c7a6893b9fa8ae94cea27363e6910b5994d3957d4d8b89decf04c0cec9d",
+      "verdict": "accepted",
+      "axiom_audit": "kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+    },
+    {
+      "target": "mo-264014",
+      "pr": 240676,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/240676",
+      "normalized_before": 106305,
+      "normalized_after": 81782,
+      "sha256": "d3f7c117f3dbd0be16fb7b43c5d262ccd7aa80bc3718890e389e6c26a24e65cb",
+      "verdict": "accepted",
+      "axiom_audit": "kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+    },
+    {
+      "target": "mo-497372",
+      "pr": 240759,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/240759",
+      "normalized_before": 12734,
+      "normalized_after": 8877,
+      "sha256": "a97160e11a429f6be8a4400ac94b4fa934690151300fdf015a8003d2a35736ba",
+      "verdict": "accepted",
+      "axiom_audit": "kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+    },
+    {
+      "target": "mo-78862",
+      "pr": 240759,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/240759",
+      "normalized_before": 7636,
+      "normalized_after": 4860,
+      "sha256": "d3626747d31fab23a84be87b4e375403ffc98252154e93efed3f122297927ed1",
+      "verdict": "accepted",
+      "axiom_audit": "kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+    },
+    {
+      "target": "mo-117733",
+      "pr": 240759,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/240759",
+      "normalized_before": 3945,
+      "normalized_after": 3159,
+      "sha256": "49aeaaf873db24296a5089e16a8c0a0cd567d54023660b44e9c78cb4a2590d5d",
+      "verdict": "accepted",
+      "axiom_audit": "kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+    },
+    {
+      "target": "mo-427087",
+      "pr": 240844,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/240844",
+      "normalized_before": 8196,
+      "normalized_after": 5644,
+      "sha256": "00779fb0f0ac478e28bf52339acce0f7716375ab34263b5303fc79305916d32e",
+      "verdict": "accepted",
+      "axiom_audit": "kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+    },
+    {
+      "target": "mo-157841",
+      "pr": 240844,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/240844",
+      "normalized_before": 9887,
+      "normalized_after": 6693,
+      "sha256": "38e4795a0e9512f921648c712cb637abbf35c1eb5def8ededeecdc657863cc2b",
+      "verdict": "accepted",
+      "axiom_audit": "kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+    },
+    {
+      "target": "oeis-a135571",
+      "pr": 240873,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/240873",
+      "normalized_before": 7539,
+      "normalized_after": 6393,
+      "sha256": "6201072771c551a8d7427ef25c9828165be49201725797ead34df8ddc6547428",
+      "verdict": "accepted",
+      "axiom_audit": "kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+    },
+    {
+      "target": "mo-372953",
+      "pr": 240873,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/240873",
+      "normalized_before": 14848,
+      "normalized_after": 12892,
+      "sha256": "5d1b8d95992af9060a07a689cc9a4cfdfa6df8c2d1e03bb704fff6b425e6a384",
+      "verdict": "accepted",
+      "axiom_audit": "kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+    },
+    {
+      "target": "mo-491705",
+      "pr": 240873,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/240873",
+      "normalized_before": 28890,
+      "normalized_after": 25662,
+      "sha256": "51a1da74ab9e9d9866baf3b8aeb250bedb21140239612d1c3f84283e621b08df",
+      "verdict": "accepted",
+      "axiom_audit": "kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+    },
+    {
+      "target": "arxiv-2501.04676",
+      "pr": 240952,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/240952",
+      "normalized_before": 5912,
+      "normalized_after": 3346,
+      "sha256": "110b91ee5bf76a5a9856d33c2c5fb2dfd8f6845a32f4e3149782b21d972e11c3",
+      "verdict": "accepted",
+      "axiom_audit": "kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+    },
+    {
+      "target": "mo-284192",
+      "pr": 240952,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/240952",
+      "normalized_before": 13921,
+      "normalized_after": 7097,
+      "sha256": "819f67efefb99ea1b59c06585ff3201eefefd61330a77f2c83b5ed54f62e3271",
+      "verdict": "accepted",
+      "axiom_audit": "kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+    }
+  ]
+}

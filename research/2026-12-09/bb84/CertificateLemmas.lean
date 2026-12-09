@@ -57,6 +57,38 @@ theorem root_iterate_bounds {a : ℝ} (ha : 0 ≤ a) (ha1 : a ≤ 1) (k : ℕ) :
 
 variable {n : Type*} [Fintype n] [DecidableEq n]
 
+@[fun_prop]
+theorem continuous_invRootPoly (k : ℕ) : Continuous (fun a : ℝ => invRootPoly a k) := by
+  induction k with
+  | zero => simpa only [invRootPoly] using (continuous_const : Continuous (fun _ : ℝ => (1 : ℝ)))
+  | succ k ih => simp only [invRootPoly]; fun_prop
+
+/-- The scalar lower polynomial lifts to PSD matrix order through functional calculus.
+The normalized spectral assumption is explicit. -/
+theorem matrix_root_lower {H : Matrix n n ℝ} (hH : H.PosSemidef)
+    (hs : ∀ x ∈ spectrum ℝ H, x ≤ 1) (k : ℕ) :
+    (cfc (fun x : ℝ => x * invRootPoly x k) H).PosSemidef ∧
+    cfc (fun x : ℝ => x * invRootPoly x k) H ≤ CFC.sqrt H := by
+  have hself : IsSelfAdjoint H := hH.isHermitian
+  have hbound (x : ℝ) (hx : x ∈ spectrum ℝ H) :=
+    root_iterate_bounds (spectrum_nonneg_of_nonneg hH.nonneg hx) (hs x hx) k
+  constructor
+  · exact (cfc_nonneg (fun x hx => (hbound x hx).1)).posSemidef
+  · rw [CFC.sqrt_eq_real_sqrt H hH.nonneg, cfcₙ_eq_cfc]
+    exact (cfc_le_iff _ _ H).mpr (fun x hx => (hbound x hx).2)
+
+/-- The trace bound used by the power-of-two normalization implies the spectral bound. -/
+theorem matrix_root_lower_of_trace {H : Matrix n n ℝ} (hH : H.PosSemidef)
+    (ht : H.trace ≤ 1) (k : ℕ) :
+    (cfc (fun x : ℝ => x * invRootPoly x k) H).PosSemidef ∧
+    cfc (fun x : ℝ => x * invRootPoly x k) H ≤ CFC.sqrt H := by
+  apply matrix_root_lower hH _ k
+  intro x hx
+  rw [hH.isHermitian.spectrum_real_eq_range_eigenvalues] at hx
+  obtain ⟨i, rfl⟩ := hx
+  rw [hH.isHermitian.trace_eq_sum_eigenvalues] at ht
+  exact (Finset.single_le_sum (fun j _ => hH.eigenvalues_nonneg j) (Finset.mem_univ i)).trans ht
+
 /-- The trace of the product of two real positive semidefinite matrices is nonnegative. -/
 theorem trace_product_nonneg {A B : Matrix n n ℝ}
     (hA : A.PosSemidef) (hB : B.PosSemidef) : 0 ≤ trace (A * B) := by
@@ -149,6 +181,8 @@ theorem quadratic_isometry_perturbation (U : E →ₗᵢ[ℝ] E) (x y : E) :
 
 end Perturbation
 
+#print axioms matrix_root_lower_of_trace
+#print axioms matrix_root_lower
 #print axioms scalar_step
 #print axioms normalized_iterate
 #print axioms root_iterate_bounds

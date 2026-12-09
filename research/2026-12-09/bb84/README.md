@@ -13,6 +13,7 @@ security reduction and sufficient outer criterion are attributed to
 | [p1336](p1336/) | 167/1250 | 2.009688049e-08 | 2147483648 | 549755813888 |
 | [p1337](p1337/) | 1337/10000 | 2.36758127e-09 | 17179869184 | 4398046511104 |
 | [p13375](p13375/) | 107/800 | 5.449866818e-10 | 68719476736 | 17592186044416 |
+| [p133775](p133775/) | 5351/40000 | 8.173898975e-11 | 549755813888 | 140737488355328 |
 
 Each positive result uses exact frozen integer weights and 2048-bit Arb ball
 arithmetic. The code evaluates a finite polynomial lower matrix square root,

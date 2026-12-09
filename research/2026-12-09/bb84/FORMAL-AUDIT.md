@@ -12,6 +12,9 @@ The file verifies:
 - the scalar Newton--Schulz update stays in [0,1] and increases;
 - every finite inverse-root polynomial iterate yields a nonnegative lower
   approximation to the scalar square root, without a convergence assumption;
+- the lower polynomial lifts through continuous functional calculus to PSD
+  real-matrix order, including a version whose sole normalization condition
+  is trace(H) <= 1;
 - nonnegativity of the trace of a product of PSD matrices and the real-matrix
   quadratic trace monotonicity used by the certificate;
 - compression error from T*T=A*A+C*C*, using Mathlib's operator-monotone square
@@ -21,7 +24,9 @@ The file verifies:
 
 The complex matrix statements include real matrices by mathematical embedding,
 but that embedding and the complete assembled certificate are not formalized
-here. The file does not prove the Schur representation, connect floating or
+here. The identification of the implemented coupled iteration with the
+functional-calculus polynomial is also outside the formalized scope.
+The file does not prove the Schur representation, connect floating or
 Arb code to Lean, or validate the complete physical security reduction.
 
 `exact_schur.py` is an independent rational audit of the Schur representation.
