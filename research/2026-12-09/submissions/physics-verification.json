@@ -1,0 +1,30 @@
+{
+  "status": "local validation passed",
+  "interval": [
+    "-9/16",
+    "-0.486520302"
+  ],
+  "claim": [
+    "-9/16",
+    "-0.48651"
+  ],
+  "seconds": 263.98,
+  "max_rss_bytes": 1531068416,
+  "files": {
+    "run.py": "19209f49182a50697865c32410abd0048f718056c66ab3f44fcd8a14477522da",
+    "README.md": "b1a0c372545f8e119118a46d816eecae685b8eee536a49aabec5fba9455df618",
+    "claim.json": "a2cd20199f852f35a46745e02c81923894b047cfcc30cf8c9b1ffddecf9c1484"
+  },
+  "independent_suites": 5,
+  "pr": 240208,
+  "url": "https://github.com/lefttosolve2/open-math-agents/pull/240208",
+  "head": "78e22eaff05e8ab1d093e2df8d8dbfd5c72d62a7",
+  "environment": {
+    "python": "3.12.8",
+    "numpy": "2.2.6",
+    "mpmath": "1.3.0",
+    "blas_threads": 1,
+    "platform": "macOS"
+  },
+  "scope": "Local full replay and independent audits; official Linux sandbox and human review remain pending"
+}

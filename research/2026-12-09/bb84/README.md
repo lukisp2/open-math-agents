@@ -14,6 +14,7 @@ security reduction and sufficient outer criterion are attributed to
 | [p1337](p1337/) | 1337/10000 | 2.36758127e-09 | 17179869184 | 4398046511104 |
 | [p13375](p13375/) | 107/800 | 5.449866818e-10 | 68719476736 | 17592186044416 |
 | [p133775](p133775/) | 5351/40000 | 8.173898975e-11 | 549755813888 | 140737488355328 |
+| [p13378](p13378/) | 6689/50000 | 5.738335626e-11 | 1099511627776 | 281474976710656 |
 
 Each positive result uses exact frozen integer weights and 2048-bit Arb ball
 arithmetic. The code evaluates a finite polynomial lower matrix square root,
@@ -41,6 +42,12 @@ give a smaller total cost: our sufficient p1335 total is 10.24 times larger.
 These are existence witnesses with tiny asymptotic rates, not practical
 finite-key protocols.
 
+These are research artifacts, not drop-in submissions to the current physics
+runner: they require python-flint, outside its fixed NumPy/mpmath environment,
+and the recorded full interval runs on this host exceed its 600-second limit.
+A contract submission would additionally need the full security reduction
+reviewed and the verifier adapted and replayed under the official limits.
+
 `svd-audit.json` records a rejected floating-eigendecomposition false positive
 at p=0.13398; factor SVD reverses its claimed advantage. `finite-p-scan.json`
 is a fixed-law exploratory scan, not an optimality statement. The numerical
@@ -52,3 +59,5 @@ Search, independent finite certificate and audit implementation: lukisp2 with
 Codex (GPT-6, exact runtime identifier not exposed), 2026-12-09.
 
 [Formal supporting lemmas and exact rational audit](FORMAL-AUDIT.md) document the separately executed Lean and rational checks.
+
+The final [13.38% exploratory retry](exploratory-1338-retry.json), seeded from the improved 13.378% law, stopped after 800 iterations with log(CE/CB) = -1.2741474542922334e-10. It remains a failed local search, is not interval-certified, and is excluded from the six certified cases above.

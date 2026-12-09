@@ -2,7 +2,20 @@
 
 `CertificateLemmas.lean` compiled under Lean 4.33.1 with the Mathlib dependency
 of formal-conjectures commit `9097e2f90e66d2f6244209cb1c07f7120d17ec53`.
-Run `lake env lean /path/to/CertificateLemmas.lean` from that pinned project.
+The pinned Mathlib commit is `0df444a360eaa60ab8c11dca51a86af692955474`.
+With Lean's `elan` manager available, a fresh checkout can be prepared with:
+
+```sh
+git clone --filter=blob:none https://github.com/google-deepmind/formal-conjectures.git
+cd formal-conjectures
+git checkout 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+lake exe cache get
+lake env lean /absolute/path/to/CertificateLemmas.lean
+```
+
+The local checker adds OMAStatements/OMAReductions library entries to its
+checkout; this standalone file imports only Mathlib and does not require those
+additions. The toolchain and dependency manifest themselves were unchanged.
 The axiom report is in `CertificateLemmas-axioms.txt`: every reported theorem
 uses only `propext`, `Classical.choice`, and `Quot.sound`. No `sorry`, new
 axioms, or `native_decide` occur in the submitted source.

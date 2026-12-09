@@ -24,13 +24,20 @@ GitHub snapshot. First-solve credits remain with the original contributors.
 | `arxiv-2501.04676` | [#240952](https://github.com/lefttosolve2/open-math-agents/pull/240952) | 5912 → 3346 |
 | `mo-284192` | [#240952](https://github.com/lefttosolve2/open-math-agents/pull/240952) | 13921 → 7097 |
 
+All fourteen exact submitted sources are collected in [proofs/](proofs/).
+For a full independent replay, use each recorded `submitted_head` from the
+owner fork so that its canonical statement/reduction prerequisites are present,
+and the pinned checker commit recorded below. The source copies here are
+identical to those already checked and published in their respective PRs.
+
 The exact hashes, toolchain and checker provenance are in
 [lean-verification.json](lean-verification.json).
 
 The separate [physics certificate PR #240208](https://github.com/lefttosolve2/open-math-agents/pull/240208)
 claims the spin-half pyrochlore Heisenberg energy interval [-9/16, -0.48651].
 Its full local pinned replay returned [-9/16, -0.486520302], inside the claim,
-in about 264 seconds. The Linux sandbox replay has not been independently
+in about 264 seconds. Exact source hashes and the local execution record are in
+[physics-verification.json](physics-verification.json). The Linux sandbox replay has not been independently
 executed in this macOS session. Independent exact graph, recoupling and
 rounding audits are archived in the
 [validation branch](https://github.com/lukisp2/open-math-agents/tree/codex/pyrochlore-validation-20261209/validation/pyrochlore-20261209).
