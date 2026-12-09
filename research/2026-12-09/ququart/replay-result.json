@@ -1,0 +1,8 @@
+{
+  "status": "all exact checks passed",
+  "frames": 1738,
+  "pairings": 10000,
+  "transversals": 160000,
+  "distinct_determinants": 16515,
+  "method": "Fraction Gaussian elimination and full rational covariance identity"
+}

@@ -1,0 +1,67 @@
+{
+  "CB_upper": "0.729306347214",
+  "CE_lower": "0.72930643979",
+  "tested_powers_of_two": [
+    {
+      "N": 1048576,
+      "raw_bits": 268435456,
+      "log_comparison_margin": "[-22.66788529445696207691148981617175431511 +/- 3.35e-39]",
+      "positive": false
+    },
+    {
+      "N": 2097152,
+      "raw_bits": 536870912,
+      "log_comparison_margin": "[-23.57438303445861706098451584826364784328 +/- 1.97e-39]",
+      "positive": false
+    },
+    {
+      "N": 4194304,
+      "raw_bits": 1073741824,
+      "log_comparison_margin": "[-24.34781326968820983984125046769829306851 +/- 2.53e-39]",
+      "positive": false
+    },
+    {
+      "N": 8388608,
+      "raw_bits": 2147483648,
+      "log_comparison_margin": "[-24.85506216075135086965829488136241638344 +/- 3.25e-39]",
+      "positive": false
+    },
+    {
+      "N": 16777216,
+      "raw_bits": 4294967296,
+      "log_comparison_margin": "[-24.82991599100125005531526139218339607476 +/- 4.28e-39]",
+      "positive": false
+    },
+    {
+      "N": 33554432,
+      "raw_bits": 8589934592,
+      "log_comparison_margin": "[-23.73995700434765928217529081661298808390 +/- 4.34e-39]",
+      "positive": false
+    },
+    {
+      "N": 67108864,
+      "raw_bits": 17179869184,
+      "log_comparison_margin": "[-20.52035643366459689162271322628987557023 +/- 2.42e-39]",
+      "positive": false
+    },
+    {
+      "N": 134217728,
+      "raw_bits": 34359738368,
+      "log_comparison_margin": "[-13.04146146529299262912100389604161676355 +/- 3.59e-39]",
+      "positive": false
+    },
+    {
+      "N": 268435456,
+      "raw_bits": 68719476736,
+      "log_comparison_margin": "[2.956030214562502212517489500483561620677 +/- 3.75e-40]",
+      "positive": true
+    }
+  ],
+  "chosen": {
+    "N": 268435456,
+    "raw_bits": 68719476736,
+    "log_comparison_margin": "[2.956030214562502212517489500483561620677 +/- 3.75e-40]",
+    "positive": true
+  },
+  "conditional_on": "Finite outer entropy inequality in DTitovAI PC231 pinned proof, not an independent full-security validation"
+}

@@ -1,0 +1,10 @@
+{
+  "n": 256,
+  "p": 0.1338,
+  "log_ratio": -3.2463409743439775e-10,
+  "success": false,
+  "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+  "calls": 910,
+  "iterations": 800,
+  "elapsed": 282.13535618782043
+}

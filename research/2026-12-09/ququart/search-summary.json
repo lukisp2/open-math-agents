@@ -1,0 +1,13 @@
+{
+  "seed": 20261209,
+  "lp_trials": 6000,
+  "exact_frames": 1738,
+  "reconstruction_rejections": 0,
+  "tested_disjoint_pairs": 255025,
+  "skipped_shared_ray_pairs": 1254428,
+  "obstructions": [],
+  "elapsed": 14.63581395149231,
+  "all_sampled_frame_pairs": true,
+  "pairing_digest": "089be061350668838a993fce4c57d40d024bf28b8a97803946310a4a9ed091c3",
+  "scope": "Sampled real ternary-ray frames only; not exhaustive and not a general impossibility proof"
+}

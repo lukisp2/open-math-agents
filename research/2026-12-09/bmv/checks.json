@@ -1,0 +1,10 @@
+{
+  "status": "all exact checks passed",
+  "counts": {
+    "run_formula_and_monotonicity": 216,
+    "individual_insertions": 77112,
+    "occupancy_distributions": 20,
+    "coefficient_couplings": 81
+  },
+  "scope": "Finite audits of the rank-one projection coefficient argument; no unrestricted BMV claim"
+}
