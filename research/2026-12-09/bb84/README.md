@@ -12,6 +12,7 @@ security reduction and sufficient outer criterion are attributed to
 | [p1335](p1335/) | 267/2000 | 9.258062927e-08 | 268435456 | 68719476736 |
 | [p1336](p1336/) | 167/1250 | 2.009688049e-08 | 2147483648 | 549755813888 |
 | [p1337](p1337/) | 1337/10000 | 2.36758127e-09 | 17179869184 | 4398046511104 |
+| [p13375](p13375/) | 107/800 | 5.449866818e-10 | 68719476736 | 17592186044416 |
 
 Each positive result uses exact frozen integer weights and 2048-bit Arb ball
 arithmetic. The code evaluates a finite polynomial lower matrix square root,
@@ -48,3 +49,5 @@ Code: Apache-2.0, consistent with the parent repository. Mathematical model
 and outer criterion: Denis Titov / DTitovAI and references in the pinned proof.
 Search, independent finite certificate and audit implementation: lukisp2 with
 Codex (GPT-6, exact runtime identifier not exposed), 2026-12-09.
+
+[Formal supporting lemmas and exact rational audit](FORMAL-AUDIT.md) document the separately executed Lean and rational checks.

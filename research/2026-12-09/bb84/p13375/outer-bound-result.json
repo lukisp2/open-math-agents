@@ -1,0 +1,115 @@
+{
+  "CB_upper": "0.9232197003707485",
+  "CE_lower": "0.9232197009157349",
+  "tested_powers_of_two": [
+    {
+      "N": 1048576,
+      "raw_bits": 268435456,
+      "log_comparison_margin": "[-20.67887990426999113932377410527678055242 +/- 1.15e-39]",
+      "positive": false
+    },
+    {
+      "N": 2097152,
+      "raw_bits": 536870912,
+      "log_comparison_margin": "[-21.71772380530610758766864064527669760739 +/- 1.13e-39]",
+      "positive": false
+    },
+    {
+      "N": 4194304,
+      "raw_bits": 1073741824,
+      "log_comparison_margin": "[-22.75602630924115611314653117563503465178 +/- 7.48e-40]",
+      "positive": false
+    },
+    {
+      "N": 8388608,
+      "raw_bits": 2147483648,
+      "log_comparison_margin": "[-23.79314467744454869354791156488832976350 +/- 4.31e-39]",
+      "positive": false
+    },
+    {
+      "N": 16777216,
+      "raw_bits": 4294967296,
+      "log_comparison_margin": "[-24.82782465680727579916130423096748301118 +/- 8.62e-40]",
+      "positive": false
+    },
+    {
+      "N": 33554432,
+      "raw_bits": 8589934592,
+      "log_comparison_margin": "[-25.85757904898414592035949795884584043427 +/- 4.44e-41]",
+      "positive": false
+    },
+    {
+      "N": 67108864,
+      "raw_bits": 17179869184,
+      "log_comparison_margin": "[-26.87744813874510591227671851937928056608 +/- 4.54e-39]",
+      "positive": false
+    },
+    {
+      "N": 134217728,
+      "raw_bits": 34359738368,
+      "log_comparison_margin": "[-27.87752268424702258919364357221999119161 +/- 2.83e-39]",
+      "positive": false
+    },
+    {
+      "N": 268435456,
+      "raw_bits": 68719476736,
+      "log_comparison_margin": "[-28.83799130987169467389113889490313174916 +/- 6.85e-40]",
+      "positive": false
+    },
+    {
+      "N": 536870912,
+      "raw_bits": 137438953472,
+      "log_comparison_margin": "[-29.71923624235974222175604605902362082196 +/- 4.77e-39]",
+      "positive": false
+    },
+    {
+      "N": 1073741824,
+      "raw_bits": 274877906944,
+      "log_comparison_margin": "[-30.44202543106066635900010793992486442070 +/- 3.35e-40]",
+      "positive": false
+    },
+    {
+      "N": 2147483648,
+      "raw_bits": 549755813888,
+      "log_comparison_margin": "[-30.84789723457910759509134835369491997038 +/- 5.00e-39]",
+      "positive": false
+    },
+    {
+      "N": 4294967296,
+      "raw_bits": 1099511627776,
+      "log_comparison_margin": "[-30.61993010351705210545384485124260601915 +/- 4.21e-40]",
+      "positive": false
+    },
+    {
+      "N": 8589934592,
+      "raw_bits": 2199023255552,
+      "log_comparison_margin": "[-29.12428216176058431304969198642984610421 +/- 4.41e-39]",
+      "positive": false
+    },
+    {
+      "N": 17179869184,
+      "raw_bits": 4398046511104,
+      "log_comparison_margin": "[-25.09327052014287451779828894647990892102 +/- 3.86e-39]",
+      "positive": false
+    },
+    {
+      "N": 34359738368,
+      "raw_bits": 8796093022208,
+      "log_comparison_margin": "[-15.99153000985364474771404654974578229316 +/- 2.43e-39]",
+      "positive": false
+    },
+    {
+      "N": 68719476736,
+      "raw_bits": 17592186044416,
+      "log_comparison_margin": "[3.251669276105997154662294405289235653775 +/- 3.13e-41]",
+      "positive": true
+    }
+  ],
+  "chosen": {
+    "N": 68719476736,
+    "raw_bits": 17592186044416,
+    "log_comparison_margin": "[3.251669276105997154662294405289235653775 +/- 3.13e-41]",
+    "positive": true
+  },
+  "conditional_on": "Finite outer entropy inequality in DTitovAI PC231 pinned proof, not an independent full-security validation"
+}
